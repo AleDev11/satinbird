@@ -20,6 +20,9 @@ you and installs it when you say so.
 
 Found a problem or have an idea? [Open an issue](https://github.com/AleDev11/satinbird/issues).
 
+Satinbird is free to download and use under its [terms of use](LICENSE.md).
+The designs you make and the code it exports are yours.
+
 ---
 
 **Español.** Diseña pantallas como HTML y CSS reales, a mano o con un agente de
@@ -28,5 +31,7 @@ IA a tu lado por MCP, y llévate el código.
 el instalador (`setup.exe`, sin permisos de administrador) o el zip portable.
 Las copias instaladas se actualizan solas. ¿Un fallo o una idea?
 [Abre una issue](https://github.com/AleDev11/satinbird/issues).
+Se descarga y se usa gratis según sus [condiciones de uso](LICENSE.md) (en
+inglés); tus diseños y el código que exporta son tuyos.
 
 This repository holds the releases of Satinbird.
