@@ -15,7 +15,40 @@ Installed copies update themselves: when a new version is out, Satinbird tells
 you and installs it when you say so.
 
 <p align="center">
-  <img src="docs/canvas.png" alt="The Satinbird canvas" width="100%">
+  <img src="docs/canvas.png" alt="The Satinbird canvas with a landing page, its layers and the inspector" width="100%">
+</p>
+
+## What it does
+
+- **A canvas like Figma**: frames, layers, auto layout, components with
+  variants and one page shown at several widths at once. Every mockup is a
+  real web page, and **Preview** runs it as one.
+- **A design system that drives everything**: variables with light and dark
+  modes, class styles and a starter kit in the style of shadcn/ui. Share one
+  design system between a client's projects, and each project updates when it
+  changes.
+- **AI agents on the canvas**: Claude Code, Codex, Cursor or any MCP client
+  can read your project and design with your components. Each agent has its
+  own cursor, and everything it does can be undone. Set it up once for every
+  project.
+- **Diagrams and data models**: flow diagrams with Mermaid in and out, and
+  database models from a SQL dump of PostgreSQL, SQLite or MySQL, out as
+  PostgreSQL. Agents draw them too.
+- **History and versions**: a timeline of every step, yours and the agents',
+  and versions kept in the project, named or every 10 minutes of work.
+- **Code you can ship**: export to React or Astro with Tailwind CSS v4 and
+  the structure of shadcn/ui.
+
+<p align="center">
+  <img src="docs/agents.png" alt="Claude Code and Codex designing a booking page, each with its own cursor" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/history.png" alt="The History panel with steps by you and by two agents" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/diagram.png" alt="A booking flow diagram with a decision selected" width="100%">
 </p>
 
 Found a problem or have an idea? [Open an issue](https://github.com/AleDev11/satinbird/issues).
@@ -26,12 +59,13 @@ The designs you make and the code it exports are yours.
 ---
 
 **Español.** Diseña pantallas como HTML y CSS reales, a mano o con un agente de
-IA a tu lado por MCP, y llévate el código.
+IA a tu lado por MCP, y llévate el código: un lienzo como Figma, un design
+system que lo mueve todo y se comparte entre los proyectos de un cliente,
+agentes con su propio cursor, diagramas y modelos de datos, un historial de
+cada paso con versiones, y exportación a React o Astro con Tailwind.
 **[Descarga la última versión](https://github.com/AleDev11/satinbird/releases/latest)**:
 el instalador (`setup.exe`, sin permisos de administrador) o el zip portable.
 Las copias instaladas se actualizan solas. ¿Un fallo o una idea?
 [Abre una issue](https://github.com/AleDev11/satinbird/issues).
 Se descarga y se usa gratis según sus [condiciones de uso](LICENSE.md) (en
 inglés); tus diseños y el código que exporta son tuyos.
-
-This repository holds the releases of Satinbird.
