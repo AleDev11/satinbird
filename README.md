@@ -7,12 +7,19 @@
 Design screens as real HTML and CSS, by hand or with an AI agent next to you
 through MCP, and take the code with you.
 
-**[Download the latest version](https://github.com/AleDev11/satinbird/releases/latest)**:
-`Satinbird-x.y.z-setup.exe` installs it for your user, without admin rights;
-the portable zip runs from any folder. Windows 10 and 11.
+**[Download the latest version](https://github.com/AleDev11/satinbird/releases/latest)**
+or choose your system at [satinbird.dev](https://satinbird.dev):
 
-Installed copies update themselves: when a new version is out, Satinbird tells
-you and installs it when you say so.
+- **Windows 10 and 11**: `-setup.exe` installs it for your user, without admin
+  rights; `-portable-x64.zip` runs from any folder.
+- **macOS 13 or later**, Apple silicon and Intel: `-macos.dmg`. The first time,
+  macOS says it cannot check the app: open System Settings, **Privacy &
+  Security**, and choose **Open Anyway**.
+- **Linux**, 64-bit: `-linux-x64.AppImage` (allow it to run with `chmod +x`),
+  `.deb` or `.rpm`.
+
+When a new version is out, Satinbird tells you. On Windows it installs it when
+you say so; elsewhere it opens the download.
 
 <p align="center">
   <img src="docs/canvas.png" alt="The Satinbird canvas with a landing page, its layers and the inspector" width="100%">
@@ -64,8 +71,10 @@ system que lo mueve todo y se comparte entre los proyectos de un cliente,
 agentes con su propio cursor, diagramas y modelos de datos, un historial de
 cada paso con versiones, y exportación a React o Astro con Tailwind.
 **[Descarga la última versión](https://github.com/AleDev11/satinbird/releases/latest)**:
-el instalador (`setup.exe`, sin permisos de administrador) o el zip portable.
-Las copias instaladas se actualizan solas. ¿Un fallo o una idea?
+para Windows, el instalador (`-setup.exe`, sin permisos de administrador) o el
+zip portable; para Mac, la imagen de disco (`-macos.dmg`; la primera vez hay que
+elegir **Abrir igualmente** en Ajustes del Sistema, Privacidad y seguridad); para
+Linux, el AppImage o los paquetes `.deb` y `.rpm`. ¿Un fallo o una idea?
 [Abre una issue](https://github.com/AleDev11/satinbird/issues).
 Se descarga y se usa gratis según sus [condiciones de uso](LICENSE.md) (en
 inglés); tus diseños y el código que exporta son tuyos.
