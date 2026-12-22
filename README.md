@@ -58,6 +58,9 @@ you say so; elsewhere it opens the download.
   <img src="docs/diagram.png" alt="A booking flow diagram with a decision selected" width="100%">
 </p>
 
+How to use it: [docs](https://satinbird.dev/docs/), and a
+[guide for AI agents](https://satinbird.dev/docs/ai/).
+
 Found a problem or have an idea? [Open an issue](https://github.com/AleDev11/satinbird/issues).
 
 Satinbird is free to download and use under its [terms of use](LICENSE.md).
@@ -74,7 +77,8 @@ cada paso con versiones, y exportación a React o Astro con Tailwind.
 para Windows, el instalador (`-setup.exe`, sin permisos de administrador) o el
 zip portable; para Mac, la imagen de disco (`-macos.dmg`; la primera vez hay que
 elegir **Abrir igualmente** en Ajustes del Sistema, Privacidad y seguridad); para
-Linux, el AppImage o los paquetes `.deb` y `.rpm`. ¿Un fallo o una idea?
+Linux, el AppImage o los paquetes `.deb` y `.rpm`. Cómo se usa:
+[documentación](https://satinbird.dev/es/docs/). ¿Un fallo o una idea?
 [Abre una issue](https://github.com/AleDev11/satinbird/issues).
 Se descarga y se usa gratis según sus [condiciones de uso](LICENSE.md) (en
 inglés); tus diseños y el código que exporta son tuyos.
