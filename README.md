@@ -41,6 +41,9 @@ you say so; elsewhere it opens the download.
 - **Diagrams and data models**: flow diagrams with Mermaid in and out, and
   database models from a SQL dump of PostgreSQL, SQLite or MySQL, out as
   PostgreSQL. Agents draw them too.
+- **Your own React app on the canvas**: link an app made with React and Vite, see
+  its real pages run as live frames, and edit them there. Changes are written
+  into its source.
 - **History and versions**: a timeline of every step, yours and the agents',
   and versions kept in the project, named or every 10 minutes of work.
 - **Code you can ship**: export to React or Astro with Tailwind CSS v4 and
